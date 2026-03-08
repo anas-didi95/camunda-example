@@ -1,0 +1,8 @@
+spring.application.name: app-task
+
+server:
+  port: 8081
+
+logging:
+  level:
+    "[com.anasdidi.camunda.app_task]": trace

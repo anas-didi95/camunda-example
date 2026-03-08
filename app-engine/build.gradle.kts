@@ -1,8 +1,8 @@
 plugins {
+  java
   id("org.springframework.boot") version "3.5.11"
   id("io.spring.dependency-management") version "1.1.7"
   id("com.diffplug.spotless") version "7.0.2"
-  java
 }
 
 group = "com.anasdidi.camunda"
@@ -18,10 +18,8 @@ dependencyManagement { imports { mavenBom("org.camunda.bpm:camunda-bom:7.24.0") 
 dependencies {
   implementation("org.camunda.bpm.springboot:camunda-bpm-spring-boot-starter-rest")
   implementation("org.camunda.bpm.springboot:camunda-bpm-spring-boot-starter-webapp")
-
   implementation("org.camunda.bpm:camunda-engine-plugin-spin")
   implementation("org.camunda.spin:camunda-spin-dataformat-all")
-
   implementation("org.springframework.boot:spring-boot-starter-jdbc")
 
   runtimeOnly("com.h2database:h2")

@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-AppTaskApplication<app-task>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.anasdidi.camunda.app_task.AppTaskApplication",
+      "projectName": "app-task",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-Application<app-engine>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.anasdidi.camunda.app_engine.Application",
+      "projectName": "app-engine",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
